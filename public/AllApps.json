@@ -1,0 +1,291 @@
+[
+  {
+    "image": "https://cdn-1.webcatalog.io/catalog/focusmate/focusmate-icon-filled-256.png?v=1714774391355",
+    "title": "FocusMate",
+    "companyName": "ZenLabs",
+    "id": 1,
+    "description": "A productivity app that helps you stay focused using the Pomodoro technique and AI reminders.",
+    "size": 45,
+    "reviews": 18230,
+    "ratingAvg": 4.6,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 520 },
+      { "name": "2 star", "count": 810 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 4000 },
+      { "name": "5 star", "count": 11500 }
+    ]
+  },
+  {
+    "image": "https://img.utdstc.com/icon/0e7/42e/0e742e87794fb2b78bddbfd508c77e534991b4385c09919f59f95c036f1a1a31:200",
+    "title": "PhotoTune",
+    "companyName": "PixelCraft Studios",
+    "id": 2,
+    "description": "A lightweight photo editor that enhances your pictures using smart filters and background blur.",
+    "size": 60,
+    "reviews": 23540,
+    "ratingAvg": 4.4,
+    "downloads": 2500000,
+    "ratings": [
+      { "name": "1 star", "count": 980 },
+      { "name": "2 star", "count": 1250 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 6300 },
+      { "name": "5 star", "count": 12910 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/79VnwktTFAXPrGMzG8yx_8RExc98MTuoXgSGQvDL9VNl7bDQ7OXcdzruWhcdjBmQuw",
+    "title": "MindEase",
+    "companyName": "CalmWorks",
+    "id": 3,
+    "description": "Meditation and sleep sounds app designed to reduce anxiety and improve sleep quality.",
+    "size": 38,
+    "reviews": 9450,
+    "ratingAvg": 4.8,
+    "downloads": 850000,
+    "ratings": [
+      { "name": "1 star", "count": 140 },
+      { "name": "2 star", "count": 210 },
+      { "name": "3 star", "count": 600 },
+      { "name": "4 star", "count": 1800 },
+      { "name": "5 star", "count": 6700 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/5SLG2s107uPPgbkjFsKxdEMI8P85FDxZzZ2lXsryBxP3DhcH49ILOtW7verzgV6Xoavz",
+    "title": "FitTrack",
+    "companyName": "ActiveMotion Ltd.",
+    "id": 4,
+    "description": "Your ultimate fitness tracker with real-time activity monitoring, calorie count, and progress charts.",
+    "size": 55,
+    "reviews": 31200,
+    "ratingAvg": 4.5,
+    "downloads": 3400000,
+    "ratings": [
+      { "name": "1 star", "count": 1300 },
+      { "name": "2 star", "count": 1800 },
+      { "name": "3 star", "count": 2600 },
+      { "name": "4 star", "count": 7200 },
+      { "name": "5 star", "count": 19300 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUTydOyaMTE2h7QDXfZoXkRs4ZX8gfyoG51A&s",
+    "title": "NoteWave",
+    "companyName": "BrightLeaf Apps",
+    "id": 5,
+    "description": "A modern note-taking app with cloud sync, markdown support, and real-time collaboration.",
+    "size": 40,
+    "reviews": 12700,
+    "ratingAvg": 4.3,
+    "downloads": 950000,
+    "ratings": [
+      { "name": "1 star", "count": 750 },
+      { "name": "2 star", "count": 890 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 3100 },
+      { "name": "5 star", "count": 6560 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzMuB0PSDrFy4qCw-72SA9kHVNBIwtwms07Q&s",
+    "title": "BudgetBuddy",
+    "companyName": "SmartFin Tech",
+    "id": 6,
+    "description": "Personal finance manager to track expenses, set budgets, and visualize spending habits.",
+    "size": 50,
+    "reviews": 22100,
+    "ratingAvg": 4.7,
+    "downloads": 2100000,
+    "ratings": [
+      { "name": "1 star", "count": 650 },
+      { "name": "2 star", "count": 740 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 4400 },
+      { "name": "5 star", "count": 15110 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/f889OcUCzNnQxLJewZ_MDpotNC0SUFb5bFwxFz7a-HNygzBAX0IsUMGJmz_DJNxR=w526-h296-rw",
+    "title": "LearnCode",
+    "companyName": "CodeSpark Education",
+    "id": 7,
+    "description": "Interactive coding tutorials for beginners covering Python, Java, and C++ with gamified lessons.",
+    "size": 72,
+    "reviews": 33200,
+    "ratingAvg": 4.9,
+    "downloads": 4200000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 900 },
+      { "name": "4 star", "count": 4100 },
+      { "name": "5 star", "count": 27300 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/YEF2UP67UgPF5_ALBp1dW2M-QONes_LM7IcCOWQElJYJmL87ZMsQ9o3tNn6s4Cy6Dh0d",
+    "title": "TravelMate",
+    "companyName": "GlobeTrek Inc.",
+    "id": 8,
+    "description": "Smart travel planner that helps you organize trips, find hotels, and explore tourist attractions.",
+    "size": 65,
+    "reviews": 15400,
+    "ratingAvg": 4.2,
+    "downloads": 1800000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 4500 },
+      { "name": "5 star", "count": 6700 }
+    ]
+  },
+
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/1040/1040230.png",
+    "title": "TaskFlow",
+    "companyName": "ProSync Labs",
+    "id": 9,
+    "description": "Organize tasks, set priorities, and collaborate seamlessly with this modern task manager.",
+    "size": 48,
+    "reviews": 18600,
+    "ratingAvg": 4.5,
+    "downloads": 1700000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 4600 },
+      { "name": "5 star", "count": 10500 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/727/727399.png",
+    "title": "SoundSphere",
+    "companyName": "EchoWave Studios",
+    "id": 10,
+    "description": "High-quality music player with equalizer controls, offline playlists, and smart song recommendations.",
+    "size": 58,
+    "reviews": 29200,
+    "ratingAvg": 4.4,
+    "downloads": 3800000,
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 1600 },
+      { "name": "3 star", "count": 2600 },
+      { "name": "4 star", "count": 7000 },
+      { "name": "5 star", "count": 16800 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+    "title": "Langly",
+    "companyName": "PolyLingua Co.",
+    "id": 11,
+    "description": "A fun way to learn new languages using AI conversations, flashcards, and daily challenges.",
+    "size": 62,
+    "reviews": 25400,
+    "ratingAvg": 4.8,
+    "downloads": 2900000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1300 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 18700 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/1946/1946436.png",
+    "title": "NewsPulse",
+    "companyName": "DailyByte Media",
+    "id": 12,
+    "description": "Stay updated with trending world news, tech, sports, and finance in one minimal interface.",
+    "size": 41,
+    "reviews": 17300,
+    "ratingAvg": 4.3,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 3800 },
+      { "name": "5 star", "count": 9400 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/747/747376.png",
+    "title": "HealthSync",
+    "companyName": "VitalWorks",
+    "id": 13,
+    "description": "Track your heart rate, calories, and steps automatically using your smartwatch and phone sensors.",
+    "size": 53,
+    "reviews": 21000,
+    "ratingAvg": 4.7,
+    "downloads": 3100000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 4300 },
+      { "name": "5 star", "count": 13500 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/1995/1995535.png",
+    "title": "ChefMate",
+    "companyName": "YumVerse",
+    "id": 14,
+    "description": "Discover new recipes, plan meals, and get personalized cooking suggestions based on your taste.",
+    "size": 64,
+    "reviews": 18500,
+    "ratingAvg": 4.6,
+    "downloads": 2400000,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 4600 },
+      { "name": "5 star", "count": 10800 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/2799/2799243.png",
+    "title": "CryptoScan",
+    "companyName": "BlockTrace Analytics",
+    "id": 15,
+    "description": "Track real-time cryptocurrency prices, trends, and portfolio insights with live notifications.",
+    "size": 57,
+    "reviews": 23800,
+    "ratingAvg": 4.5,
+    "downloads": 2800000,
+    "ratings": [
+      { "name": "1 star", "count": 1100 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 13500 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/2920/2920212.png",
+    "title": "BookNest",
+    "companyName": "ReadMore Ltd.",
+    "id": 16,
+    "description": "A digital library app for reading eBooks, audiobooks, and saving personalized reading notes.",
+    "size": 68,
+    "reviews": 26700,
+    "ratingAvg": 4.9,
+    "downloads": 4500000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 900 },
+      { "name": "4 star", "count": 4000 },
+      { "name": "5 star", "count": 21000 }
+    ]
+  }
+]
